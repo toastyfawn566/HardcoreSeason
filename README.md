@@ -4,9 +4,26 @@ A Paper plugin for a shared hardcore world. One death ends the attempt for every
 
 Players use a normal Paper client. There is no client mod.
 
+## Download
+
+Pick the jar that matches the Paper version the server is running. The files are in the [`jars`](jars) folder. Put that file in the server's `plugins` folder and restart. The filename can stay as it is.
+
+| Paper | Download |
+| --- | --- |
+| 26.3 | [HardcoreSeason-26.3.jar](jars/HardcoreSeason-26.3.jar) |
+| 26.2 | [HardcoreSeason-26.2.jar](jars/HardcoreSeason-26.2.jar) |
+| 26.1.2 | [HardcoreSeason-26.1.2.jar](jars/HardcoreSeason-26.1.2.jar) |
+| 1.21.11 | [HardcoreSeason-1.21.11.jar](jars/HardcoreSeason-1.21.11.jar) |
+| 1.21.8 | [HardcoreSeason-1.21.8.jar](jars/HardcoreSeason-1.21.8.jar) |
+| 1.21.4 | [HardcoreSeason-1.21.4.jar](jars/HardcoreSeason-1.21.4.jar) |
+| 1.21.1 | [HardcoreSeason-1.21.1.jar](jars/HardcoreSeason-1.21.1.jar) |
+| 1.21 | [HardcoreSeason-1.21.jar](jars/HardcoreSeason-1.21.jar) |
+
+The plugin is played on Paper 26.3. The other jars were compiled for those Paper versions.
+
 ## Install
 
-Put `HardcoreSeason.jar` in the server's `plugins` folder and restart. Operators open the menu with `/hardcore`. The first join message tells each player that a death deletes the world until it reaches 12 hours.
+Operators open the menu with `/hardcore`. The first join message tells each player that a death deletes the world until it reaches 12 hours.
 
 `threshold-hours` in `plugins/HardcoreSeason/config.yml` changes that time.
 
