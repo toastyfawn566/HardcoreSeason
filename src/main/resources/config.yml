@@ -1,0 +1,23 @@
+# Hours spent in the attempt before a death is kept.
+# Time counts only while at least one player is in the overworld, nether, or end.
+# Under this time, a death deletes the world and starts a new seed.
+# At or over this time, the world is copied into the archives folder first.
+threshold-hours: 12
+
+# How long the vanilla death screen stays up before players are moved.
+countdown-seconds: 5
+
+# After a long world is archived, start a fresh seed.
+# The copy stays available with /hardcore restore.
+# Set this to false to leave the same world running after the copy.
+continue-after-archive: true
+
+# Saved worlds. A relative path is inside the server directory.
+archive-directory: archives
+
+# The attempt boss bar at the top of the screen.
+# These are the defaults. A player can hide the bar or the time for themselves.
+# Color can be purple, red, pink, blue, green, yellow, or white.
+show-boss-bar: true
+boss-bar-time: true
+boss-bar-color: PURPLE

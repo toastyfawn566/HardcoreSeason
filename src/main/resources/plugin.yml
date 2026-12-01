@@ -1,0 +1,20 @@
+name: HardcoreSeason
+version: '${version}'
+main: dev.toast.hardcoreseason.HardcoreSeasonPlugin
+api-version: '${apiVersion}'
+description: Shared hardcore attempts. A death wipes a short world, or archives a long one, then starts a new seed.
+author: toast
+
+commands:
+  hardcore:
+    description: Show the current attempt, or manage saved worlds.
+    usage: /hardcore [menu|status|save [name]|archives|restore <name>]
+    permission: hardcoreseason.use
+
+permissions:
+  hardcoreseason.use:
+    description: View the current attempt.
+    default: true
+  hardcoreseason.admin:
+    description: Save, restore, or delete a world, change the attempt, or force a reset.
+    default: op
