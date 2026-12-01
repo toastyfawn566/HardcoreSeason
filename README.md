@@ -4,6 +4,10 @@ A Paper plugin for a shared hardcore world. One death ends the attempt for every
 
 Players use a normal Paper client. There is no client mod.
 
+<p align="center">
+  <a href="https://buymeacoffee.com/toastyfawn566"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="48"></a>
+</p>
+
 ## Download
 
 Pick the jar that matches the Paper version the server is running. The files are in the [`jars`](jars) folder. Put that file in the server's `plugins` folder and restart. The filename can stay as it is.
